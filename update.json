@@ -1,12 +1,13 @@
 {
-  "version": "6.06.40",
-  "versionCode": 404,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.40.apk",
-  "sha256": "35faac85c1badb8b51d1ea6317358a9ea6d0ed1ba7c00b8a86e48f030c88ab39",
+  "version": "6.06.41",
+  "versionCode": 405,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.41.apk",
+  "sha256": "d3398fcebd606e827723538dc094b19b361f3e9fb1adac68b704c85fd9a25885",
   "notes": [
-    "应用内自动更新测试版",
-    "用于验证 6.06.40 更新流程",
-    "不包含额外功能改动"
+    "更新配置改为多镜像并行拉取，最快可用节点立即生效",
+    "单个镜像超时不再拖慢整体检查",
+    "检查更新按钮点击后立即显示检查中状态",
+    "手动检查会直接打开应用内更新页"
   ],
   "minVersionCode": 0,
   "force": false,
@@ -19,5 +20,5 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798753096075
+  "updatedAt": 1798753598223
 }
