@@ -1,13 +1,15 @@
 {
-  "version": "6.06.41",
-  "versionCode": 405,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.41.apk",
-  "sha256": "d3398fcebd606e827723538dc094b19b361f3e9fb1adac68b704c85fd9a25885",
+  "version": "6.06.42",
+  "versionCode": 406,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.42.apk",
+  "sha256": "48288938ab6b518f543f2e7a4af9309b5baf6df389310d792d013e7d96b0dc21",
   "notes": [
-    "更新配置改为多镜像并行拉取，最快可用节点立即生效",
-    "单个镜像超时不再拖慢整体检查",
-    "检查更新按钮点击后立即显示检查中状态",
-    "手动检查会直接打开应用内更新页"
+    "修复打开应用时更新页可能留下黑色空屏的问题",
+    "更新页改为渲染成功后再显示，渲染异常自动关闭并回退",
+    "修复视频评论首次加载超时后长期空白",
+    "评论区新增加载失败后的重新加载入口",
+    "音乐播放器自动补全网易云或 iTunes 封面",
+    "更新 51吃瓜和每日大赛线路并过滤正文无关图片"
   ],
   "minVersionCode": 0,
   "force": false,
@@ -20,5 +22,5 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798753598223
+  "updatedAt": 1798754829101
 }
