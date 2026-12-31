@@ -1,14 +1,11 @@
 {
-  "version": "6.06.44",
-  "versionCode": 408,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.44.apk",
-  "sha256": "37ce05dc6883764463665be8c2830eaa730b8456615befbe01604631f1645af2",
+  "version": "6.06.45",
+  "versionCode": 409,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.45.apk",
+  "sha256": "e7236b4520ce63cf23601d53cbe7e506f54ecc1b44bbe817e95413149a4861ce",
   "notes": [
-    "进入视频详情自动暂停音乐并隐藏悬浮歌词",
-    "进入帖子详情自动暂停音乐并隐藏悬浮歌词",
-    "进入短视频详情自动暂停音乐并隐藏悬浮歌词",
-    "退出这些详情后按播放状态恢复音乐",
-    "应用外系统悬浮歌词同步隐藏"
+    "优化部分底层算法与处理流程",
+    "提升数据处理效率与稳定性"
   ],
   "minVersionCode": 0,
   "force": false,
@@ -21,5 +18,5 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798755729965
+  "updatedAt": 1798757179910
 }
