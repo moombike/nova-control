@@ -1,15 +1,14 @@
 {
-  "version": "6.06.43",
-  "versionCode": 407,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.43.apk",
-  "sha256": "84c763d1ff3fe8edcf6a7937a0ff2e2438785ddc111dc4b5b11300b52a1da4d3",
+  "version": "6.06.44",
+  "versionCode": 408,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.44.apk",
+  "sha256": "37ce05dc6883764463665be8c2830eaa730b8456615befbe01604631f1645af2",
   "notes": [
-    "修复 AcFan 请求排队过多时仍继续占用队列的问题",
-    "AcFan 排队拥挤时改用最小请求间隔，提升刷新和搜索速度",
-    "更新日志按内容自动分为大更新、中更新、小更新",
-    "修复搜索界面加载更多时滚动位置回退",
-    "优化视频进度条拖动跳转，提前加载目标位置",
-    "拖动进度条时不再被播放时间更新覆盖"
+    "进入视频详情自动暂停音乐并隐藏悬浮歌词",
+    "进入帖子详情自动暂停音乐并隐藏悬浮歌词",
+    "进入短视频详情自动暂停音乐并隐藏悬浮歌词",
+    "退出这些详情后按播放状态恢复音乐",
+    "应用外系统悬浮歌词同步隐藏"
   ],
   "minVersionCode": 0,
   "force": false,
@@ -22,5 +21,5 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798755516766
+  "updatedAt": 1798755729965
 }
