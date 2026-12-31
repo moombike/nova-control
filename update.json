@@ -1,0 +1,18 @@
+{
+  "version": "6.06.37",
+  "versionCode": 401,
+  "url": "https://gcore.jsdelivr.net/gh/moombike/nova-control@main/Nova.apk",
+  "sha256": "27870700d5ddba94ee0314c9780c660be9137390b514d7689a79ef73839552ac",
+  "notes": [],
+  "minVersionCode": 0,
+  "force": false,
+  "autoUpdate": true,
+  "kill": false,
+  "notice": "",
+  "blocked": {
+    "card": [],
+    "acfan": [],
+    "android": []
+  },
+  "allow": []
+}
