@@ -1,15 +1,15 @@
 {
-  "version": "6.06.42",
-  "versionCode": 406,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.42.apk",
-  "sha256": "48288938ab6b518f543f2e7a4af9309b5baf6df389310d792d013e7d96b0dc21",
+  "version": "6.06.43",
+  "versionCode": 407,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.43.apk",
+  "sha256": "84c763d1ff3fe8edcf6a7937a0ff2e2438785ddc111dc4b5b11300b52a1da4d3",
   "notes": [
-    "修复打开应用时更新页可能留下黑色空屏的问题",
-    "更新页改为渲染成功后再显示，渲染异常自动关闭并回退",
-    "修复视频评论首次加载超时后长期空白",
-    "评论区新增加载失败后的重新加载入口",
-    "音乐播放器自动补全网易云或 iTunes 封面",
-    "更新 51吃瓜和每日大赛线路并过滤正文无关图片"
+    "修复 AcFan 请求排队过多时仍继续占用队列的问题",
+    "AcFan 排队拥挤时改用最小请求间隔，提升刷新和搜索速度",
+    "更新日志按内容自动分为大更新、中更新、小更新",
+    "修复搜索界面加载更多时滚动位置回退",
+    "优化视频进度条拖动跳转，提前加载目标位置",
+    "拖动进度条时不再被播放时间更新覆盖"
   ],
   "minVersionCode": 0,
   "force": false,
@@ -22,5 +22,5 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798754829101
+  "updatedAt": 1798755516766
 }
