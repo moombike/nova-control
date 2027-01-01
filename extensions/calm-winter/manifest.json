@@ -1,18 +1,50 @@
 {
   "id": "calm-winter",
   "name": "雪夜粒子",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "effect",
   "author": "Nova 官方",
-  "description": "把雪花装饰换成冷蓝色调，适合搭配深色主题。",
-  "minAppVersion": "6.06.61",
+  "description": "把雪花装饰换成冷蓝色调，可调密度和大小。",
+  "minAppVersion": "6.06.63",
   "decor": {
-    "snow": true,
     "colors": {
       "dark": "190,225,255",
       "light": "90,120,170"
+    }
+  },
+  "settings": [
+    {
+      "key": "density2",
+      "type": "select",
+      "label": "粒子密度",
+      "options": [
+        {
+          "value": "low",
+          "label": "低"
+        },
+        {
+          "value": "medium",
+          "label": "中"
+        },
+        {
+          "value": "high",
+          "label": "高"
+        }
+      ],
+      "default": "medium",
+      "category": "beauty",
+      "var": "--ext-snow-density"
     },
-    "density": "medium",
-    "speed": "slow"
-  }
+    {
+      "key": "speed2",
+      "type": "range",
+      "label": "粒子速度",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 5,
+      "category": "beauty",
+      "var": "--ext-snow-speed"
+    }
+  ]
 }
