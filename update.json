@@ -19,5 +19,17 @@
   },
   "allow": [],
   "updatedAt": 1798785414727,
-  "minVersion": "6.06.51"
+  "minVersion": "6.06.51",
+  "notices": [
+    {
+      "id": "test-20270101-1",
+      "style": "brief",
+      "title": "Nova 通知测试",
+      "body": "GitHub 全员通知通道已上线。这是一条测试通知，2 小时后自动隐藏。",
+      "time": 1798785680293,
+      "until": 1798792880293,
+      "minVersion": "6.06.55",
+      "signature": "Nova 官方"
+    }
+  ]
 }
