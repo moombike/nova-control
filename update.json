@@ -1,13 +1,15 @@
 {
-  "version": "6.06.68",
-  "versionCode": 432,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.68.apk",
-  "sha256": "a1d2decf20f97b4a3418cbfd10b15af49dc27480ecda5995c90bfc8618868994",
+  "version": "6.06.69",
+  "versionCode": 433,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.69.apk",
+  "sha256": "cdcbd573f35a8f5b7dcbf557ed0232707e74f74ba55e222bc3e4c5c972ba61e5",
   "notes": [
-    "修复扩展点击音效只播放开头、声音不完整的问题",
-    "补全设置开关、选项和折叠面板等控件的点击音效"
+    "修复场景背景层尺寸与显示异常导致配图不显示的问题",
+    "场景与开机图片改走更稳定的代理通道",
+    "自动补齐旧版初音扩展缺失的界面配图数据",
+    "主题同时设置根背景色，减少页面底部色带"
   ],
-  "minVersionCode": 428,
+  "minVersionCode": 429,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -18,8 +20,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798829130230,
-  "minVersion": "6.06.64",
+  "updatedAt": 1798829961514,
+  "minVersion": "6.06.65",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
