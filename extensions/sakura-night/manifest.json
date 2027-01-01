@@ -1,0 +1,31 @@
+{
+  "id": "sakura-night",
+  "name": "夜樱",
+  "version": "1.0.0",
+  "type": "theme",
+  "author": "Nova 官方",
+  "description": "粉樱与暮紫配色，柔和的夜色主题。",
+  "minAppVersion": "6.06.61",
+  "preview": "",
+  "theme": {
+    "colors": {
+      "accent1": "#ff7eb6",
+      "accent2": "#a855f7",
+      "accent3": "#60a5fa",
+      "bg": "#120818",
+      "fg": "#fdf2ff",
+      "muted": "#b8a3cf",
+      "surface1": "rgba(58,24,66,.62)",
+      "surface2": "rgba(24,10,32,.60)",
+      "surfaceSolid": "rgba(20,8,28,.94)",
+      "navbg": "rgba(18,8,24,.78)",
+      "line": "rgba(255,255,255,.08)",
+      "glassSoft": "rgba(255,255,255,.065)",
+      "glassStrong": "rgba(255,255,255,.11)",
+      "bgGrad": "radial-gradient(120% 90% at 15% 0%,#4a1450 0%,#120818 58%)"
+    },
+    "radius": 24,
+    "blur": 18,
+    "cover": true
+  }
+}
