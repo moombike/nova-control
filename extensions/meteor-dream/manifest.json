@@ -1,0 +1,43 @@
+{
+  "id": "meteor-dream",
+  "name": "星河流光",
+  "version": "1.0.0",
+  "type": "effect",
+  "author": "Nova 效果工坊",
+  "description": "斜落的流星与细微星尘，沿用当前主题强调色，不改配色。",
+  "minAppVersion": "6.06.64",
+  "settings": [
+    {
+      "key": "show",
+      "type": "toggle",
+      "label": "显示流星",
+      "desc": "关闭后保留扩展，只隐藏流星",
+      "category": "beauty",
+      "cls": "ext-meteor-on",
+      "default": true
+    },
+    {
+      "key": "opacity",
+      "type": "range",
+      "label": "流光亮度",
+      "min": 10,
+      "max": 80,
+      "step": 5,
+      "default": 55,
+      "category": "beauty",
+      "var": "--ext-meteor-opacity"
+    },
+    {
+      "key": "speed",
+      "type": "range",
+      "label": "流星速度",
+      "min": 3,
+      "max": 12,
+      "step": 1,
+      "default": 7,
+      "category": "beauty",
+      "var": "--ext-meteor-speed"
+    }
+  ],
+  "css": "@keyframes extMeteorFall{0%{background-position:8% -10%,58% 0%,32% 18%,80% 34%;opacity:0}12%{opacity:1}100%{background-position:-7% 110%,43% 118%,17% 136%,65% 152%;opacity:0}}\nbody.ext-meteor-on #app::after{content:\"\";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:calc(var(--ext-meteor-opacity,55)/100);background-image:linear-gradient(118deg,transparent 46%,rgba(255,255,255,.9) 50%,rgba(var(--accent2-rgb),.45) 53%,transparent 58%),linear-gradient(118deg,transparent 46%,rgba(255,255,255,.7) 50%,transparent 55%),linear-gradient(118deg,transparent 46%,rgba(var(--accent1-rgb),.65) 50%,transparent 55%),linear-gradient(118deg,transparent 47%,rgba(255,255,255,.5) 50%,transparent 53%);background-size:2px 170px,2px 120px,2px 140px,2px 90px;background-repeat:no-repeat;animation:extMeteorFall calc(var(--ext-meteor-speed,7)*1s) linear infinite;mix-blend-mode:screen;will-change:background-position,opacity}\nbody.no-anim.ext-meteor-on #app::after,body.perf-lite.ext-meteor-on #app::after,body.perf-low.ext-meteor-on #app::after,body.fx-lite.ext-meteor-on #app::after{animation:none!important;opacity:.12}\nbody.battery.ext-meteor-on #app::after{display:none!important}\n@media (prefers-reduced-motion:reduce){body.ext-meteor-on #app::after{animation:none!important;opacity:.12}}"
+}
