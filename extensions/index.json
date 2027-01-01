@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "updatedAt": "2027-01-01T21:30:00+08:00",
+  "extensions": [
+    {
+      "id": "aurora-gold",
+      "name": "极光·金",
+      "version": "1.0.0",
+      "type": "theme",
+      "author": "Nova 官方",
+      "description": "金蓝极光主题",
+      "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/aurora-gold/manifest.json"
+    },
+    {
+      "id": "sakura-night",
+      "name": "夜樱",
+      "version": "1.0.0",
+      "type": "theme",
+      "author": "Nova 官方",
+      "description": "粉樱与暮紫配色",
+      "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/sakura-night/manifest.json"
+    },
+    {
+      "id": "sparkle-motion",
+      "name": "星屑动效",
+      "version": "1.0.0",
+      "type": "animation",
+      "author": "Nova 官方",
+      "description": "闪光过渡与更快动画",
+      "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/sparkle-motion/manifest.json"
+    },
+    {
+      "id": "calm-winter",
+      "name": "雪夜粒子",
+      "version": "1.0.0",
+      "type": "effect",
+      "author": "Nova 官方",
+      "description": "冷蓝雪花配色",
+      "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/calm-winter/manifest.json"
+    }
+  ]
+}
