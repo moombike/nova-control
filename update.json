@@ -1,14 +1,14 @@
 {
-  "version": "6.06.61",
-  "versionCode": 425,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.61.apk",
-  "sha256": "9d3be3f4fcd4b6021391d30057724391038be6bc7701ab90651c3ae4e2f78401",
+  "version": "6.06.62",
+  "versionCode": 426,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.62.apk",
+  "sha256": "0e09d6b831d57ab2352d065dc61e4aee6d3b39d93e84e37099ded2d45d261092",
   "notes": [
-    "修复评论图片渲染异常",
-    "修复更新页打开报错",
-    "提升日志分类准确性"
+    "新增扩展包管理与 GitHub 扩展索引",
+    "支持主题、动画和视觉装饰扩展",
+    "扩展包独立于 APK 更新，可在线安装或导入"
   ],
-  "minVersionCode": 421,
+  "minVersionCode": 422,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -19,8 +19,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798794542888,
-  "minVersion": "6.06.57",
+  "updatedAt": 1798811092986,
+  "minVersion": "6.06.58",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
