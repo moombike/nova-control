@@ -22,6 +22,17 @@
   "minVersion": "6.06.53",
   "notices": [
     {
+      "id": "srv-mycoos0e-z6gwp",
+      "title": "这只是一个测试",
+      "body": "康神开播了",
+      "time": 1798789270478,
+      "style": "notice",
+      "until": 1798875670478,
+      "popup": true,
+      "forcePopup": true,
+      "confirmSec": 3
+    },
+    {
       "id": "srv-myco1yvr-hy512",
       "title": "ysnb",
       "body": "ysnb",
