@@ -1,13 +1,13 @@
 {
-  "version": "6.06.59",
-  "versionCode": 423,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.59.apk",
-  "sha256": "9d9492fd155d178eeae710c4a0a6a52847c38c3895e08ccd1b83786c13a5c6a1",
+  "version": "6.06.60",
+  "versionCode": 424,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.60.apk",
+  "sha256": "19c0110e8e9dba7064db4199bfa0ed3a38d2b5bc74de5b277ae2b9b1ae2c712e",
   "notes": [
-    "优化视频刷新与加载速度",
-    "优化部分底层算法与处理流程"
+    "修复部分设备启动页卡住",
+    "提升启动稳定性与旧 WebView 兼容"
   ],
-  "minVersionCode": 419,
+  "minVersionCode": 420,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -18,8 +18,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798793615373,
-  "minVersion": "6.06.55",
+  "updatedAt": 1798794101695,
+  "minVersion": "6.06.56",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
