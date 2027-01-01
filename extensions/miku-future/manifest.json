@@ -166,9 +166,9 @@
     },
     "title": "初音未来",
     "subtitle": "HATSUNE MIKU",
-    "voice": "assets/asa_dayo.mp3",
+    "voice": "assets/moe_kyun.mp3",
     "voiceVolume": 0.62,
-    "duration": 2800
+    "duration": 3000
   },
   "clickSfx": {
     "src": "assets/hora_ne.mp3",
