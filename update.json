@@ -1,14 +1,13 @@
 {
-  "version": "6.06.67",
-  "versionCode": 431,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.67.apk",
-  "sha256": "947079a383ed2d849e3f9f2277b7ca210a39b4a94f161b91c0947dcc625e8dc4",
+  "version": "6.06.68",
+  "versionCode": 432,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.68.apk",
+  "sha256": "a1d2decf20f97b4a3418cbfd10b15af49dc27480ecda5995c90bfc8618868994",
   "notes": [
-    "修复主题背景图始终只显示纯色的问题",
-    "修复设置等整屏页面的重影与断层",
-    "桌面图标仍可切换，应用名保持 Nova"
+    "修复扩展点击音效只播放开头、声音不完整的问题",
+    "补全设置开关、选项和折叠面板等控件的点击音效"
   ],
-  "minVersionCode": 427,
+  "minVersionCode": 428,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -19,8 +18,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798826285361,
-  "minVersion": "6.06.63",
+  "updatedAt": 1798829130230,
+  "minVersion": "6.06.64",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
