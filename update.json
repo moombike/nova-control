@@ -1,15 +1,17 @@
 {
-  "version": "6.06.50",
-  "versionCode": 414,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.50.apk",
-  "sha256": "73a663cfabbeb4400f59700424b891f8465f95429d5bc76c75ea9554bf95a1ad",
+  "version": "6.06.51",
+  "versionCode": 415,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.51.apk",
+  "sha256": "cf0acb013865fab08c5ae269b2c328db646454bc7b3ac5a608ca8e07a0128104",
   "notes": [
-    "版本与最新版相差 5 个小版本或 1 个中版本时，必须更新后才能继续使用",
-    "强制更新页增加版本差距提示并适配主题与动画设置",
-    "精简部分页面中无实际作用的说明文字",
-    "保留最低版本、强制更新和原有正常更新方式"
+    "应用内更新改为原生多连接下载，提升下载速度",
+    "支持后台下载并在系统通知栏实时显示进度",
+    "后台下载完成后可在更新页直接安装",
+    "新增新年快乐通知，每年 1 月 1 日显示一次",
+    "新年通知使用红金主题、烟花特效和动画适配",
+    "精简部分界面说明文字"
   ],
-  "minVersionCode": 410,
+  "minVersionCode": 411,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -20,6 +22,6 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798777853440,
-  "minVersion": "6.06.46"
+  "updatedAt": 1798779098062,
+  "minVersion": "6.06.47"
 }
