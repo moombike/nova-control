@@ -4,8 +4,11 @@
   "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.49.apk",
   "sha256": "4261c6025169e192509f9d3ac01b22d10940664e5fedbb80a6b4ed1756879719",
   "notes": [
-    "优化部分底层算法与处理流程",
-    "提升数据处理效率与稳定性"
+    "关注与取消关注会同步到 AcFan 账号",
+    "AcFan 端的关注和粉丝变化会同步回 Nova",
+    "重新打开、登录、回前台或恢复网络后自动刷新",
+    "关注列表、粉丝列表和资料统计会更新",
+    "原有正常使用流程保持不变"
   ],
   "minVersionCode": 0,
   "force": false,
