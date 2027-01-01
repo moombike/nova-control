@@ -1,15 +1,15 @@
 {
-  "version": "6.06.64",
-  "versionCode": 428,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.64.apk",
-  "sha256": "1e1dbfa63a4fc782ecee6284bf0edc0b95a7f584db44fe256f7c2cb866efd990",
+  "version": "6.06.65",
+  "versionCode": 429,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.65.apk",
+  "sha256": "477415eadae7038662d989893bf0fbc466ea2aab2f71fbed5816f37c04b094ee",
   "notes": [
-    "扩展包支持全界面配图、GIF与视频背景",
-    "扩展包支持自定义点击音效、开机动画与开机语音",
-    "扩展包支持切换桌面图标与横屏模式",
-    "扩展包可随主题一键停用恢复默认"
+    "修复扩展包未安装却显示已启用/已下载的问题",
+    "优化大型扩展包启用速度，状态立即响应",
+    "扩展包「编辑」支持直接删除扩展包及其数据",
+    "修正扩展分类计数显示"
   ],
-  "minVersionCode": 424,
+  "minVersionCode": 425,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -20,8 +20,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798822116472,
-  "minVersion": "6.06.60",
+  "updatedAt": 1798823321365,
+  "minVersion": "6.06.61",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
