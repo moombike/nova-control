@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T00:28:00+08:00",
+  "updatedAt": "2027-01-02T01:15:00+08:00",
   "extensions": [
     {
       "id": "sakura-night",
@@ -37,6 +37,42 @@
       "author": "Nova 主题社区",
       "description": "青绿主题配色、全界面同人插画、专属点击音效与开机动画/语音",
       "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/miku-future/manifest.json"
+    },
+    {
+      "id": "aurora-veil",
+      "name": "极光薄幕",
+      "version": "1.0.0",
+      "type": "effect",
+      "author": "Nova 效果工坊",
+      "description": "流动的极光光带，沿用当前主题配色",
+      "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/aurora-veil/manifest.json"
+    },
+    {
+      "id": "summer-fireflies",
+      "name": "夏夜流萤",
+      "version": "1.0.0",
+      "type": "effect",
+      "author": "Nova 效果工坊",
+      "description": "缓缓漂浮的萤火光点，不改变主题配色",
+      "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/summer-fireflies/manifest.json"
+    },
+    {
+      "id": "fine-rain",
+      "name": "细雨窗",
+      "version": "1.0.0",
+      "type": "effect",
+      "author": "Nova 效果工坊",
+      "description": "窗外斜斜落下的细雨，安静不抢戏",
+      "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/fine-rain/manifest.json"
+    },
+    {
+      "id": "meteor-dream",
+      "name": "星河流光",
+      "version": "1.0.0",
+      "type": "effect",
+      "author": "Nova 效果工坊",
+      "description": "斜落的流星与细微星尘，沿用当前主题强调色",
+      "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/meteor-dream/manifest.json"
     }
   ]
 }
