@@ -1,0 +1,43 @@
+{
+  "id": "fine-rain",
+  "name": "细雨窗",
+  "version": "1.0.0",
+  "type": "effect",
+  "author": "Nova 效果工坊",
+  "description": "窗外斜斜落下的细雨，安静不抢戏，不改主题配色。",
+  "minAppVersion": "6.06.64",
+  "settings": [
+    {
+      "key": "show",
+      "type": "toggle",
+      "label": "显示细雨",
+      "desc": "关闭后保留扩展，只隐藏雨丝",
+      "category": "beauty",
+      "cls": "ext-rain-on",
+      "default": true
+    },
+    {
+      "key": "opacity",
+      "type": "range",
+      "label": "雨丝亮度",
+      "min": 10,
+      "max": 70,
+      "step": 5,
+      "default": 38,
+      "category": "beauty",
+      "var": "--ext-rain-opacity"
+    },
+    {
+      "key": "speed",
+      "type": "range",
+      "label": "落雨速度",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 2,
+      "category": "beauty",
+      "var": "--ext-rain-speed"
+    }
+  ],
+  "css": "@keyframes extRainFall{0%{transform:translate3d(0,-12%,0)}100%{transform:translate3d(-9%,12%,0)}}\nbody.ext-rain-on #app::before{content:\"\";position:fixed;inset:-20% -10%;z-index:-1;pointer-events:none;opacity:calc(var(--ext-rain-opacity,38)/100);background-image:repeating-linear-gradient(103deg,transparent 0 32px,rgba(220,240,255,.30) 32px 33px,transparent 33px 64px),repeating-linear-gradient(101deg,transparent 0 53px,rgba(255,255,255,.18) 53px 54px,transparent 54px 108px);background-size:220px 420px,330px 620px;animation:extRainFall calc(var(--ext-rain-speed,2)*1.6s) linear infinite;will-change:transform;mix-blend-mode:screen}\nbody.no-anim.ext-rain-on #app::before,body.perf-lite.ext-rain-on #app::before,body.perf-low.ext-rain-on #app::before,body.fx-lite.ext-rain-on #app::before{animation:none!important;opacity:.12}\nbody.battery.ext-rain-on #app::before{display:none!important}\n@media (prefers-reduced-motion:reduce){body.ext-rain-on #app::before{animation:none!important;opacity:.12}}"
+}
