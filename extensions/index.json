@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T22:30:00+08:00",
+  "updatedAt": "2027-01-01T22:40:00+08:00",
   "extensions": [
     {
       "id": "sakura-night",
       "name": "夜樱",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "type": "theme",
       "author": "Nova 官方",
       "description": "粉樱与暮紫配色",
@@ -14,7 +14,7 @@
     {
       "id": "sparkle-motion",
       "name": "星屑动效",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "type": "animation",
       "author": "Nova 官方",
       "description": "闪光过渡与更快动画",
@@ -23,7 +23,7 @@
     {
       "id": "calm-winter",
       "name": "雪夜粒子",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "type": "effect",
       "author": "Nova 官方",
       "description": "冷蓝雪花配色",
