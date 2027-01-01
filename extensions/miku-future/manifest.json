@@ -1,0 +1,212 @@
+{
+  "id": "miku-future",
+  "name": "初音未来 · 青绿歌姬",
+  "version": "1.0.0",
+  "type": "theme",
+  "author": "Nova 主题社区 · 素材来自同人画师与 Piapro",
+  "description": "初音未来主题：青绿配色、全界面同人插画、专属点击音效与开机动画/语音。可在扩展包中一键停用恢复默认。",
+  "minAppVersion": "6.06.64",
+  "preview": "assets/home.jpg",
+  "brand": "初音未来",
+  "theme": {
+    "colors": {
+      "accent1": "#39c5bb",
+      "accent2": "#7ef9e6",
+      "accent3": "#f06292",
+      "bg": "#051318",
+      "fg": "#e9fffb",
+      "muted": "#9dc8c2",
+      "surface1": "rgba(10,42,45,.66)",
+      "surface2": "rgba(5,24,29,.62)",
+      "surfaceSolid": "rgba(4,20,24,.95)",
+      "navbg": "rgba(3,18,22,.82)",
+      "line": "rgba(126,249,230,.15)",
+      "glassSoft": "rgba(126,249,230,.055)",
+      "glassStrong": "rgba(126,249,230,.12)",
+      "bgGrad": "radial-gradient(120% 90% at 15% 0%, #0e4146 0%, #041014 60%)",
+      "scrim": "linear-gradient(180deg,rgba(0,20,24,.18),rgba(0,8,10,.42))",
+      "shadow": "0 18px 46px rgba(0,30,34,.45)"
+    },
+    "radius": 22,
+    "blur": 18,
+    "cover": true
+  },
+  "animation": {
+    "speed": 1.06,
+    "transition": {
+      "mode": "fade"
+    }
+  },
+  "scenes": {
+    "home": {
+      "type": "image",
+      "src": "assets/home.jpg",
+      "position": "center",
+      "opacity": 0.5
+    },
+    "search": {
+      "type": "image",
+      "src": "assets/search.jpg",
+      "position": "center",
+      "opacity": 0.46
+    },
+    "fav": {
+      "type": "image",
+      "src": "assets/fav.jpg",
+      "position": "center",
+      "opacity": 0.46
+    },
+    "shortfav": {
+      "type": "gif",
+      "src": "assets/miku-trio.gif",
+      "position": "center",
+      "opacity": 0.42
+    },
+    "dl": {
+      "type": "image",
+      "src": "assets/dl.jpg",
+      "position": "center",
+      "opacity": 0.45
+    },
+    "me": {
+      "type": "image",
+      "src": "assets/me.jpg",
+      "position": "center",
+      "opacity": 0.46
+    },
+    "history": {
+      "type": "image",
+      "src": "assets/history.jpg",
+      "position": "center",
+      "opacity": 0.44
+    },
+    "follows": {
+      "type": "image",
+      "src": "assets/follows.jpg",
+      "position": "center",
+      "opacity": 0.46
+    },
+    "blacklist": {
+      "type": "gif",
+      "src": "assets/miku-chibi.gif",
+      "position": "center",
+      "opacity": 0.36
+    },
+    "settings": {
+      "type": "image",
+      "src": "assets/settings.jpg",
+      "position": "center",
+      "opacity": 0.42
+    },
+    "detail": {
+      "type": "image",
+      "src": "assets/detail.jpg",
+      "position": "center",
+      "opacity": 0.44
+    },
+    "updates": {
+      "type": "gif",
+      "src": "assets/miku-trio.gif",
+      "position": "center",
+      "opacity": 0.38
+    },
+    "notify": {
+      "type": "gif",
+      "src": "assets/miku-chibi.gif",
+      "position": "center",
+      "opacity": 0.38
+    },
+    "acfanuser": {
+      "type": "gif",
+      "src": "assets/miku-chibi.gif",
+      "position": "center",
+      "opacity": 0.38
+    },
+    "jmuser": {
+      "type": "gif",
+      "src": "assets/miku-chibi.gif",
+      "position": "center",
+      "opacity": 0.38
+    },
+    "qqdetail": {
+      "type": "gif",
+      "src": "assets/miku-chibi.gif",
+      "position": "center",
+      "opacity": 0.38
+    },
+    "ksdetail": {
+      "type": "gif",
+      "src": "assets/miku-chibi.gif",
+      "position": "center",
+      "opacity": 0.38
+    },
+    "bilidetail": {
+      "type": "gif",
+      "src": "assets/miku-chibi.gif",
+      "position": "center",
+      "opacity": 0.38
+    },
+    "deer": {
+      "type": "image",
+      "src": "assets/boot.jpg",
+      "position": "center",
+      "opacity": 0.4
+    },
+    "default": {
+      "type": "image",
+      "src": "assets/home.jpg",
+      "position": "center",
+      "opacity": 0.5
+    }
+  },
+  "boot": {
+    "media": {
+      "src": "assets/boot.jpg",
+      "type": "image"
+    },
+    "title": "初音未来",
+    "subtitle": "HATSUNE MIKU",
+    "voice": "assets/asa_dayo.mp3",
+    "voiceVolume": 0.62,
+    "duration": 2800
+  },
+  "clickSfx": {
+    "src": "assets/hora_ne.mp3",
+    "volume": 0.28,
+    "maxMs": 520
+  },
+  "icon": {
+    "alias": "miku",
+    "label": "初音未来"
+  },
+  "settings": [
+    {
+      "key": "showScene",
+      "type": "toggle",
+      "label": "全界面同人插画",
+      "desc": "在每个界面显示初音未来背景配图",
+      "category": "beauty",
+      "cls": "show-ext-scene",
+      "default": true
+    },
+    {
+      "key": "vignette",
+      "type": "toggle",
+      "label": "背景压暗与暗角",
+      "desc": "让文字在插画上更清晰",
+      "category": "beauty",
+      "cls": "miku-vignette",
+      "default": true
+    },
+    {
+      "key": "glassSoft",
+      "type": "toggle",
+      "label": "柔光玻璃卡片",
+      "desc": "给卡片的青绿描边加一层柔光",
+      "category": "appearance",
+      "cls": "miku-glass",
+      "default": false
+    }
+  ],
+  "css": "html[data-nova-ext=\"miku-future\"] #topbar .brand{letter-spacing:2px}\nhtml[data-nova-ext=\"miku-future\"] .logo-dot{background:linear-gradient(135deg,#39c5bb,#f06292)!important;box-shadow:0 0 14px rgba(57,197,187,.75)!important}\nhtml[data-nova-ext=\"miku-future\"] #topbar::after{background:linear-gradient(90deg,transparent,rgba(57,197,187,.55),rgba(240,98,146,.45),transparent)!important}\nhtml[data-nova-ext=\"miku-future\"] .glass,html[data-nova-ext=\"miku-future\"] .setcard,html[data-nova-ext=\"miku-future\"] .card{border-color:rgba(126,249,230,.15)}\nhtml[data-nova-ext=\"miku-future\"] body.miku-glass .glass,html[data-nova-ext=\"miku-future\"] body.miku-glass .setcard,html[data-nova-ext=\"miku-future\"] body.miku-glass .card{border-color:rgba(126,249,230,.26)!important;box-shadow:0 10px 30px rgba(0,60,66,.22),inset 0 1px 0 rgba(255,255,255,.10)!important}\nhtml[data-nova-ext=\"miku-future\"] #bottomnav .navbtn.active,html[data-nova-ext=\"miku-future\"] .navpill{filter:saturate(1.15)}\nhtml[data-nova-ext=\"miku-future\"] .hero h1,html[data-nova-ext=\"miku-future\"] .gate-splash-word{text-shadow:0 0 22px rgba(57,197,187,.35)}\nhtml[data-nova-ext=\"miku-future\"] body.miku-vignette #novaExtScene .ext-scene-media::after{background:linear-gradient(180deg,rgba(0,24,28,.42) 0%,rgba(0,10,14,.12) 32%,rgba(0,14,18,.52) 100%)!important}\nbody:not(.show-ext-scene) #novaExtScene{display:none!important}\nbody.no-anim #novaExtScene .ext-scene-media,body.perf-lite #novaExtScene .ext-scene-media,body.battery #novaExtScene .ext-scene-media{opacity:.18!important}\nbody.perf-lite #novaExtScene .ext-scene-media video{display:none!important}\n@media (prefers-reduced-motion:reduce){#novaExtScene .ext-scene-media{opacity:.25!important}}\n"
+}
