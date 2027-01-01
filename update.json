@@ -1,14 +1,15 @@
 {
-  "version": "6.06.52",
-  "versionCode": 416,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.52.apk",
-  "sha256": "d3a4b0b175feb432807d621d2a9100c91aab29127e70b7c55fb3fa48ff80f117",
+  "version": "6.06.53",
+  "versionCode": 417,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.53.apk",
+  "sha256": "9f360b4759b9e30f425aa1dd9d464259aacfefa29edede4c6cd33b27bb0da3f6",
   "notes": [
-    "优化部分底层算法与处理流程",
-    "提升数据处理效率与稳定性",
-    "修复部分页面主题配色未同步的问题"
+    "修复视频详情页标签被误当作关注的问题",
+    "点击标签会自动搜索该标签的全部内容",
+    "标签不再显示关注勾选状态",
+    "保留已有本地标签数据，不影响原有正常使用"
   ],
-  "minVersionCode": 412,
+  "minVersionCode": 413,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -19,6 +20,6 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798780210975,
-  "minVersion": "6.06.48"
+  "updatedAt": 1798780531488,
+  "minVersion": "6.06.49"
 }
