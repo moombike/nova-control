@@ -1,16 +1,13 @@
 {
-  "version": "6.06.54",
-  "versionCode": 418,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.54.apk",
-  "sha256": "83a647fb11f7dee0fca214546133c565cafdfc612369a7fb3927b1900c99766f",
+  "version": "6.06.55",
+  "versionCode": 419,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.55.apk",
+  "sha256": "a2f3353b38617350e5e57e7a0bbc2611646a689833a613b9d245c8ac49918df6",
   "notes": [
-    "应用锁新增指纹解锁，可开启隐藏截图与最近任务画面，并支持立即锁定",
-    "视频手势新增横向滑动进度预览，手势 HUD 升级并加入轻震动反馈",
-    "更新通知栏支持暂停、继续、取消和安装，应用内同步显示暂停状态",
-    "新增春节、情人节、中秋、圣诞节庆主题与背景粒子，可在美化包中关闭",
-    "新增界面统一适配主题、动画、省电、低性能和无动画设置"
+    "优化部分底层算法与处理流程",
+    "提升数据处理效率与稳定性"
   ],
-  "minVersionCode": 414,
+  "minVersionCode": 415,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -21,6 +18,6 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798783243571,
-  "minVersion": "6.06.50"
+  "updatedAt": 1798785414727,
+  "minVersion": "6.06.51"
 }
