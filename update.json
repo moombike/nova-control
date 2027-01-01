@@ -1,14 +1,19 @@
 {
-  "version": "6.06.72",
-  "versionCode": 436,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.72.apk",
-  "sha256": "d6cf25eca37149bfea19e42d93db2831b9cbf8f196d2d152b3374b86344f648b",
+  "version": "6.06.73",
+  "versionCode": 437,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.73.apk",
+  "sha256": "a02b9821c339d7503cf743507fc67d2f49414e542218ababd38276d11e7c29b6",
   "notes": [
-    "自动更新会汇总所有更新源并选择版本号最高的最新版本",
-    "更新目标改为最新版本，不再被较旧的缓存版本抢先",
-    "版本差距过大时直接以最新版本作为强制更新目标"
+    "初音点击语音改为同一时间只播放一个，避免连续点击时的重叠吵闹",
+    "语音播放结束后增加短暂冷却，减少频繁触发",
+    "保留语音完整播放，不再截断",
+    "优化开局自动检查和手动检查更新速度，按钮更快恢复",
+    "自动更新汇总所有更新源并选择版本号最高的最新版本",
+    "主页底部栏支持短按与长按选中反馈",
+    "主页底部栏支持长按拖动切换页面，选中胶囊跟随手指移动",
+    "选中高亮与拖动反馈适配动态玻璃及无动画、省电模式"
   ],
-  "minVersionCode": 432,
+  "minVersionCode": 433,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -19,8 +24,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798831749483,
-  "minVersion": "6.06.68",
+  "updatedAt": 1798833327857,
+  "minVersion": "6.06.69",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
