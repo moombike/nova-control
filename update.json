@@ -1,13 +1,13 @@
 {
-  "version": "6.06.57",
-  "versionCode": 421,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.57.apk",
-  "sha256": "25d8caa8b9b363c01852522109dccd2f71ff6a091b4b11ffac281bdaeed648e4",
+  "version": "6.06.58",
+  "versionCode": 422,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.58.apk",
+  "sha256": "ade5b446e7ee532dee9406810c88560bb078f51d69584014d08854fce6a5b624",
   "notes": [
     "优化部分底层算法与处理流程",
     "提升数据处理效率与稳定性"
   ],
-  "minVersionCode": 417,
+  "minVersionCode": 418,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -18,8 +18,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798788872452,
-  "minVersion": "6.06.53",
+  "updatedAt": 1798789566919,
+  "minVersion": "6.06.54",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
