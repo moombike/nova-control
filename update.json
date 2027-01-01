@@ -1,15 +1,16 @@
 {
-  "version": "6.06.65",
-  "versionCode": 429,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.65.apk",
-  "sha256": "477415eadae7038662d989893bf0fbc466ea2aab2f71fbed5816f37c04b094ee",
+  "version": "6.06.66",
+  "versionCode": 430,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.66.apk",
+  "sha256": "7c49ea9ef102db3dcc5f1e8b342ca92a8a0e783b5bd5ff8ffcc0588184c5a7fb",
   "notes": [
-    "修复扩展包未安装却显示已启用/已下载的问题",
-    "优化大型扩展包启用速度，状态立即响应",
-    "扩展包「编辑」支持直接删除扩展包及其数据",
-    "修正扩展分类计数显示"
+    "修复加载主题后应用名称变成主题名的问题",
+    "桌面图标仍可切换，应用名保持 Nova",
+    "修复部分界面背景图不显示",
+    "GIF 背景图改为原样加载并保留动画",
+    "设置覆盖页现在也会透出主题背景"
   ],
-  "minVersionCode": 425,
+  "minVersionCode": 426,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -20,8 +21,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798823321365,
-  "minVersion": "6.06.61",
+  "updatedAt": 1798825221812,
+  "minVersion": "6.06.62",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
