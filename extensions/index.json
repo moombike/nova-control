@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T22:40:00+08:00",
+  "updatedAt": "2027-01-02T00:28:00+08:00",
   "extensions": [
     {
       "id": "sakura-night",
@@ -28,6 +28,15 @@
       "author": "Nova 官方",
       "description": "冷蓝雪花配色",
       "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/calm-winter/manifest.json"
+    },
+    {
+      "id": "miku-future",
+      "name": "初音未来 · 青绿歌姬",
+      "version": "1.0.0",
+      "type": "theme",
+      "author": "Nova 主题社区",
+      "description": "青绿主题配色、全界面同人插画、专属点击音效与开机动画/语音",
+      "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/miku-future/manifest.json"
     }
   ]
 }
