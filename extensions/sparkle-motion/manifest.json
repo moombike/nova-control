@@ -1,0 +1,16 @@
+{
+  "id": "sparkle-motion",
+  "name": "星屑动效",
+  "version": "1.0.0",
+  "type": "animation",
+  "author": "Nova 官方",
+  "description": "页面切换带轻微闪光与缩放，动画倍率 1.15 倍；无动画或低性能模式自动降级。",
+  "minAppVersion": "6.06.61",
+  "animation": {
+    "speed": 1.15,
+    "easing": "smooth",
+    "transition": {
+      "mode": "sparkle"
+    }
+  }
+}
