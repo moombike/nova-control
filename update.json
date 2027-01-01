@@ -1,15 +1,15 @@
 {
-  "version": "6.06.70",
-  "versionCode": 434,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.70.apk",
-  "sha256": "73e2ee1843a437b0ed585afc84791b70681a404c50665ec716adf96e3c76575e",
+  "version": "6.06.71",
+  "versionCode": 435,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.71.apk",
+  "sha256": "4e05239db67f1c88c0a03cd5b58b650085520eb8a182704637100876378fd396",
   "notes": [
-    "修复场景开关开启但配图仍被隐藏的问题",
-    "场景层按开关直接控制显示，不再依赖主题类名",
-    "自动恢复被关闭的初音场景开关一次",
-    "新增场景渲染诊断信息，帮助定位背景图问题"
+    "修复星屑动效等空场景扩展遮挡初音背景图的问题",
+    "按当前界面查找真正包含背景配图的扩展",
+    "恢复背景图片缓存加载，减少等待",
+    "移除临时场景诊断输出"
   ],
-  "minVersionCode": 430,
+  "minVersionCode": 431,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -20,8 +20,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798830860766,
-  "minVersion": "6.06.66",
+  "updatedAt": 1798831184875,
+  "minVersion": "6.06.67",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
