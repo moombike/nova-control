@@ -1,15 +1,14 @@
 {
-  "version": "6.06.71",
-  "versionCode": 435,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.71.apk",
-  "sha256": "4e05239db67f1c88c0a03cd5b58b650085520eb8a182704637100876378fd396",
+  "version": "6.06.72",
+  "versionCode": 436,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.72.apk",
+  "sha256": "d6cf25eca37149bfea19e42d93db2831b9cbf8f196d2d152b3374b86344f648b",
   "notes": [
-    "修复星屑动效等空场景扩展遮挡初音背景图的问题",
-    "按当前界面查找真正包含背景配图的扩展",
-    "恢复背景图片缓存加载，减少等待",
-    "移除临时场景诊断输出"
+    "自动更新会汇总所有更新源并选择版本号最高的最新版本",
+    "更新目标改为最新版本，不再被较旧的缓存版本抢先",
+    "版本差距过大时直接以最新版本作为强制更新目标"
   ],
-  "minVersionCode": 431,
+  "minVersionCode": 432,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -20,8 +19,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798831184875,
-  "minVersion": "6.06.67",
+  "updatedAt": 1798831749483,
+  "minVersion": "6.06.68",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
