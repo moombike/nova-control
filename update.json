@@ -22,6 +22,15 @@
   "minVersion": "6.06.51",
   "notices": [
     {
+      "id": "srv-mycngtwh-9p76u",
+      "title": "内部发布测试",
+      "body": "Token 与应用内发布流程验证，仅内部测试。",
+      "time": 1798787220065,
+      "style": "brief",
+      "until": 1798873620065,
+      "minVersion": "9.0.0"
+    },
+    {
       "id": "srv-mycndm5g-lmz4s",
       "title": "测试111",
       "body": "kskbl",
