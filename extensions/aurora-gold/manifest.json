@@ -1,0 +1,31 @@
+{
+  "id": "aurora-gold",
+  "name": "极光·金",
+  "version": "1.0.0",
+  "type": "theme",
+  "author": "Nova 官方",
+  "description": "金蓝极光主题：深空蓝背景配金色与青色高光，适合夜间浏览。",
+  "minAppVersion": "6.06.61",
+  "preview": "",
+  "theme": {
+    "colors": {
+      "accent1": "#ffd166",
+      "accent2": "#3b82f6",
+      "accent3": "#22d3ee",
+      "bg": "#06121f",
+      "fg": "#eef6ff",
+      "muted": "#93a7c4",
+      "surface1": "rgba(20,42,72,.62)",
+      "surface2": "rgba(8,22,42,.60)",
+      "surfaceSolid": "rgba(8,18,34,.94)",
+      "navbg": "rgba(6,16,30,.78)",
+      "line": "rgba(255,255,255,.09)",
+      "glassSoft": "rgba(255,255,255,.07)",
+      "glassStrong": "rgba(255,255,255,.12)",
+      "bgGrad": "radial-gradient(120% 90% at 15% 0%,#123a63 0%,#06121f 58%)"
+    },
+    "radius": 22,
+    "blur": 20,
+    "cover": true
+  }
+}
