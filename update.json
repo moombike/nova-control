@@ -1,19 +1,15 @@
 {
-  "version": "6.06.73",
-  "versionCode": 437,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.73.apk",
-  "sha256": "a02b9821c339d7503cf743507fc67d2f49414e542218ababd38276d11e7c29b6",
+  "version": "6.06.74",
+  "versionCode": 438,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.74.apk",
+  "sha256": "e20cb1e605f59d55afd4ced3d9cebb05ad6374d6ded75cd0d18fd1e9016092ed",
   "notes": [
-    "初音点击语音改为同一时间只播放一个，避免连续点击时的重叠吵闹",
-    "语音播放结束后增加短暂冷却，减少频繁触发",
-    "保留语音完整播放，不再截断",
-    "优化开局自动检查和手动检查更新速度，按钮更快恢复",
-    "自动更新汇总所有更新源并选择版本号最高的最新版本",
-    "主页底部栏支持短按与长按选中反馈",
-    "主页底部栏支持长按拖动切换页面，选中胶囊跟随手指移动",
-    "选中高亮与拖动反馈适配动态玻璃及无动画、省电模式"
+    "参考现代底部栏动画：选中项图标弹性放大、标签轻微上浮",
+    "点击加入水波扩散反馈",
+    "拖动时选中胶囊弹性跟随，松手自然落位",
+    "动画适配动态玻璃，以及无动画、低性能、省电和减少动画设置"
   ],
-  "minVersionCode": 433,
+  "minVersionCode": 434,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -24,8 +20,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798833327857,
-  "minVersion": "6.06.69",
+  "updatedAt": 1798834235420,
+  "minVersion": "6.06.70",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
