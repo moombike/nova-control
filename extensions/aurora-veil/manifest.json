@@ -1,0 +1,44 @@
+{
+  "id": "aurora-veil",
+  "name": "极光薄幕",
+  "version": "1.0.0",
+  "type": "effect",
+  "author": "Nova 效果工坊",
+  "description": "流动的极光光带，沿用当前主题配色，不替换任何颜色。",
+  "minAppVersion": "6.06.64",
+  "preview": "",
+  "settings": [
+    {
+      "key": "show",
+      "type": "toggle",
+      "label": "显示极光",
+      "desc": "关闭后保留扩展，只隐藏极光",
+      "category": "beauty",
+      "cls": "ext-aurora-on",
+      "default": true
+    },
+    {
+      "key": "opacity",
+      "type": "range",
+      "label": "光带亮度",
+      "min": 10,
+      "max": 70,
+      "step": 5,
+      "default": 34,
+      "category": "beauty",
+      "var": "--ext-aurora-opacity"
+    },
+    {
+      "key": "speed",
+      "type": "range",
+      "label": "流动速度",
+      "min": 10,
+      "max": 40,
+      "step": 2,
+      "default": 22,
+      "category": "beauty",
+      "var": "--ext-aurora-speed"
+    }
+  ],
+  "css": "@keyframes extAuroraDrift{0%{transform:translate3d(-6%,-4%,0) rotate(0deg) scale(1.08)}50%{transform:translate3d(6%,3%,0) rotate(2deg) scale(1.16)}100%{transform:translate3d(-6%,-4%,0) rotate(0deg) scale(1.08)}}\nbody.ext-aurora-on::before{content:\"\";position:fixed;inset:-18% -12%;z-index:-1;pointer-events:none;opacity:calc(var(--ext-aurora-opacity,34)/100);background:linear-gradient(112deg,transparent 8%,rgba(var(--accent1-rgb),.55) 26%,transparent 44%),linear-gradient(112deg,transparent 32%,rgba(var(--accent2-rgb),.42) 52%,transparent 68%),linear-gradient(112deg,transparent 52%,rgba(var(--accent3-rgb),.30) 70%,transparent 88%);filter:blur(30px);mix-blend-mode:screen;animation:extAuroraDrift calc(var(--ext-aurora-speed,22)*1s) ease-in-out infinite;will-change:transform}\nbody.no-anim.ext-aurora-on::before,body.perf-lite.ext-aurora-on::before,body.perf-low.ext-aurora-on::before,body.fx-lite.ext-aurora-on::before{animation:none!important;opacity:.12}\nbody.battery.ext-aurora-on::before{display:none!important}\n@media (prefers-reduced-motion:reduce){body.ext-aurora-on::before{animation:none!important;opacity:.12}}"
+}
