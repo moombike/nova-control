@@ -1,16 +1,17 @@
 {
-  "version": "6.06.83",
-  "versionCode": 447,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.83.apk",
-  "sha256": "d48ecc33f448ada4a1c46bc8c153687e67d4586797963b214052c12d9bef4dd8",
+  "version": "6.06.84",
+  "versionCode": 448,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.84.apk",
+  "sha256": "21faad38d5ee9d0cad2f2e1af93c2185727406def225a1e0b9d8b43d19600266",
   "notes": [
-    "绘梨衣背景按手机横竖屏自动切换横屏/竖屏视频，旋转屏幕立即切换",
-    "修复开机视频在部分模式变成图片的问题，并避免开场声音与首页背景声音重叠",
-    "安装或更新扩展时自动预下载全部背景、开机与音效素材，之后启动直接读取本地缓存",
-    "修复禁用初音未来后点击音效和应用图标仍残留的问题",
-    "扩展详情新增使用说明，并补充所有扩展示例说明"
+    "扩展包安装或更新必须等全部素材下载并校验可渲染后才算成功，并显示素材下载进度",
+    "修复扩展详情弹层被扩展包页面遮挡的问题",
+    "所有界面隐藏 GitHub 网址",
+    "禁用扩展后立即关闭其背景、音效、图标、开机动画等全部内容",
+    "设置页的扩展包大项直接进入扩展详情，扩展列表整项可点开详情",
+    "扩展页、扩展列表、分类标签与详情说明增加入场和按压动画，适配动画速度、无动画、低性能、省电与减少动画"
   ],
-  "minVersionCode": 443,
+  "minVersionCode": 444,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -21,8 +22,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798896036121,
-  "minVersion": "6.06.79",
+  "updatedAt": 1798899735842,
+  "minVersion": "6.06.80",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
