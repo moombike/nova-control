@@ -1,14 +1,15 @@
 {
-  "version": "6.06.77",
-  "versionCode": 441,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.77.apk",
-  "sha256": "90f9da24503ea0a3b3ef1dad40c412532b2aa8d74c991fdcf2bec7132943f647",
+  "version": "6.06.78",
+  "versionCode": 442,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.78.apk",
+  "sha256": "097e028726fd63a05299fd7494de34f0733b3fcb7ba2c6043e9afdfb8c90ac8d",
   "notes": [
-    "修复主页栏拖动中途被系统手势打断，导致只能在选项附近小范围移动的问题",
-    "主页栏触摸不再被页面滑动和下拉刷新抢占，拖动更跟手",
-    "拖动中被打断时按最后位置落定，不再弹回原选项"
+    "首屏卡片文字适配拆成空闲分批处理，减少刚打开时的掉帧和卡顿",
+    "启动时非关键后台任务、设备采集与登录同步延后执行，先保证页面可操作",
+    "启动遮罩显示期间暂停装饰与骨架动画，遮罩消失后自动恢复",
+    "静态资源加入 ETag 协商缓存，再次打开不必重复传输整份脚本和样式"
   ],
-  "minVersionCode": 437,
+  "minVersionCode": 438,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -19,8 +20,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798865489038,
-  "minVersion": "6.06.73",
+  "updatedAt": 1798868337790,
+  "minVersion": "6.06.74",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
