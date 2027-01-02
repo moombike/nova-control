@@ -1,11 +1,11 @@
 {
   "id": "huiliyi-sunset",
   "name": "上杉绘梨衣 · 落日余晖",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "theme",
   "author": "Nova 主题社区 · 素材由用户提供",
-  "description": "绘梨衣主题：夕阳余晖暖配色、全界面统一循环视频背景（保留声音与1080p画质）、绘梨衣开机动画。",
-  "minAppVersion": "6.06.81",
+  "description": "绘梨衣主题：夕阳余晖暖配色、全界面统一循环视频背景（横屏/竖屏自动适配，保留声音与1080p画质）、绘梨衣开机动画。",
+  "minAppVersion": "6.06.83",
   "preview": "assets/cover.jpg",
   "brand": "绘梨衣",
   "theme": {
@@ -46,7 +46,27 @@
       "opacity": 0.62,
       "audio": true,
       "volume": 0.55,
-      "loop": true
+      "loop": true,
+      "portrait": {
+        "type": "video",
+        "src": "assets/petal-portrait-1080.mp4",
+        "poster": "assets/petal-portrait-cover.jpg",
+        "position": "center",
+        "opacity": 0.62,
+        "audio": true,
+        "volume": 0.55,
+        "loop": true
+      },
+      "landscape": {
+        "type": "video",
+        "src": "assets/petal-1080.mp4",
+        "poster": "assets/petal-cover.jpg",
+        "position": "center",
+        "opacity": 0.62,
+        "audio": true,
+        "volume": 0.55,
+        "loop": true
+      }
     },
     "detail": {
       "type": "video",
@@ -56,7 +76,27 @@
       "opacity": 0.5,
       "audio": true,
       "volume": 0.45,
-      "loop": true
+      "loop": true,
+      "portrait": {
+        "type": "video",
+        "src": "assets/petal-portrait-1080.mp4",
+        "poster": "assets/petal-portrait-cover.jpg",
+        "position": "center",
+        "opacity": 0.5,
+        "audio": true,
+        "volume": 0.45,
+        "loop": true
+      },
+      "landscape": {
+        "type": "video",
+        "src": "assets/petal-1080.mp4",
+        "poster": "assets/petal-cover.jpg",
+        "position": "center",
+        "opacity": 0.5,
+        "audio": true,
+        "volume": 0.45,
+        "loop": true
+      }
     },
     "short": {
       "type": "video",
@@ -66,7 +106,27 @@
       "opacity": 0.5,
       "audio": true,
       "volume": 0.4,
-      "loop": true
+      "loop": true,
+      "portrait": {
+        "type": "video",
+        "src": "assets/petal-portrait-1080.mp4",
+        "poster": "assets/petal-portrait-cover.jpg",
+        "position": "center",
+        "opacity": 0.5,
+        "audio": true,
+        "volume": 0.4,
+        "loop": true
+      },
+      "landscape": {
+        "type": "video",
+        "src": "assets/huiliyi-1080.mp4",
+        "poster": "assets/huiliyi-cover.jpg",
+        "position": "center",
+        "opacity": 0.5,
+        "audio": true,
+        "volume": 0.4,
+        "loop": true
+      }
     }
   },
   "boot": {
@@ -126,5 +186,12 @@
       "default": true
     }
   ],
-  "css": "html[data-nova-ext=\"huiliyi-sunset\"] #topbar .brand{letter-spacing:2px;color:#ffe7d2}\nhtml[data-nova-ext=\"huiliyi-sunset\"] .logo-dot{background:linear-gradient(135deg,#f0a35e,#ef6f6f)!important;box-shadow:0 0 14px rgba(240,163,94,.7)!important}\nhtml[data-nova-ext=\"huiliyi-sunset\"] #topbar::after{background:linear-gradient(90deg,transparent,rgba(240,163,94,.55),rgba(239,111,111,.45),rgba(201,139,214,.4),transparent)!important}\nhtml[data-nova-ext=\"huiliyi-sunset\"] .glass,html[data-nova-ext=\"huiliyi-sunset\"] .setcard,html[data-nova-ext=\"huiliyi-sunset\"] .card{border-color:rgba(255,190,140,.16)}\nhtml[data-nova-ext=\"huiliyi-sunset\"] body.hl-glass .glass,html[data-nova-ext=\"huiliyi-sunset\"] body.hl-glass .setcard,html[data-nova-ext=\"huiliyi-sunset\"] body.hl-glass .card{border-color:rgba(255,190,140,.28)!important;box-shadow:0 10px 30px rgba(70,28,10,.22),inset 0 1px 0 rgba(255,255,255,.10)!important}\nhtml[data-nova-ext=\"huiliyi-sunset\"] body.hl-vignette #novaExtScene .ext-scene-media::after{background:linear-gradient(180deg,rgba(30,10,8,.38) 0%,rgba(20,6,10,.08) 34%,rgba(18,5,10,.46) 100%)!important}\nbody:not(.show-ext-scene) #novaExtScene{display:none!important}\nbody.no-anim #novaExtScene .ext-scene-media,body.perf-lite #novaExtScene .ext-scene-media,body.battery #novaExtScene .ext-scene-media{opacity:.18!important}\nbody.perf-lite #novaExtScene .ext-scene-media video{display:none!important}\n@media (prefers-reduced-motion:reduce){#novaExtScene .ext-scene-media{opacity:.25!important}}"
+  "css": "html[data-nova-ext=\"huiliyi-sunset\"] #topbar .brand{letter-spacing:2px;color:#ffe7d2}\nhtml[data-nova-ext=\"huiliyi-sunset\"] .logo-dot{background:linear-gradient(135deg,#f0a35e,#ef6f6f)!important;box-shadow:0 0 14px rgba(240,163,94,.7)!important}\nhtml[data-nova-ext=\"huiliyi-sunset\"] #topbar::after{background:linear-gradient(90deg,transparent,rgba(240,163,94,.55),rgba(239,111,111,.45),rgba(201,139,214,.4),transparent)!important}\nhtml[data-nova-ext=\"huiliyi-sunset\"] .glass,html[data-nova-ext=\"huiliyi-sunset\"] .setcard,html[data-nova-ext=\"huiliyi-sunset\"] .card{border-color:rgba(255,190,140,.16)}\nhtml[data-nova-ext=\"huiliyi-sunset\"] body.hl-glass .glass,html[data-nova-ext=\"huiliyi-sunset\"] body.hl-glass .setcard,html[data-nova-ext=\"huiliyi-sunset\"] body.hl-glass .card{border-color:rgba(255,190,140,.28)!important;box-shadow:0 10px 30px rgba(70,28,10,.22),inset 0 1px 0 rgba(255,255,255,.10)!important}\nhtml[data-nova-ext=\"huiliyi-sunset\"] body.hl-vignette #novaExtScene .ext-scene-media::after{background:linear-gradient(180deg,rgba(30,10,8,.38) 0%,rgba(20,6,10,.08) 34%,rgba(18,5,10,.46) 100%)!important}\nbody:not(.show-ext-scene) #novaExtScene{display:none!important}\nbody.no-anim #novaExtScene .ext-scene-media,body.perf-lite #novaExtScene .ext-scene-media,body.battery #novaExtScene .ext-scene-media{opacity:.18!important}\nbody.perf-lite #novaExtScene .ext-scene-media video{display:none!important}\n@media (prefers-reduced-motion:reduce){#novaExtScene .ext-scene-media{opacity:.25!important}}",
+  "details": [
+    "横屏时使用落日余晖横屏背景，竖屏时自动切换为竖屏背景视频；旋转手机立即切换，无需重进。",
+    "背景视频支持声音与循环播放；打开主视频时会自动静音，返回后恢复。",
+    "可在扩展设置中开关「统一视频背景」「背景声音」「背景暗角」「暖光玻璃」。",
+    "开机动画使用落日余晖视频，带声音播放，开机完成后自动切换首页背景。",
+    "可在扩展包中停用或删除，停用后恢复默认外观，图标恢复 Nova。"
+  ]
 }
