@@ -1,17 +1,16 @@
 {
-  "version": "6.06.81",
-  "versionCode": 445,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.81.apk",
-  "sha256": "0864a5aee171128c1db6397a52d46e4b4406f99fb6cba841247843a65273a5f7",
+  "version": "6.06.82",
+  "versionCode": 446,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.82.apk",
+  "sha256": "ecb5dbe9fb45c67bb5a9b495f79c3c6be5ace77028896b4ff86a95a53d4fec31",
   "notes": [
-    "新增「上杉绘梨衣 · 落日余晖」主题扩展：统一循环视频背景，保留声音与高清画质",
-    "新增绘梨衣全屏开机动画，带声音播放和结束淡出",
-    "视频背景支持声音、音量、循环与海报图，切换界面和前后台不再重新加载",
-    "扩展的视频与 GIF 使用本地持久缓存，后台退出重进无需重新下载解码",
-    "扩展包列表新增「隐藏已下载」开关、更新检测与一键更新，并可查看更完整的扩展详情",
-    "扩展更新时保留原有启用状态，不影响其他同类型扩展"
+    "修复扩展源请求失败时长时间等待的问题，切换镜像更快",
+    "扩展素材本地缓存增加容量上限与自动清理，卸载扩展时清理对应缓存",
+    "不同镜像共用同一份扩展素材缓存，切换镜像不再重复下载",
+    "背景视频自动播放被静音后，首次点击或触摸可恢复声音",
+    "开机视频在无动画、低性能和省电模式下不再播放"
   ],
-  "minVersionCode": 441,
+  "minVersionCode": 442,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -22,8 +21,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798883354242,
-  "minVersion": "6.06.77",
+  "updatedAt": 1798884277284,
+  "minVersion": "6.06.78",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
