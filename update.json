@@ -1,13 +1,17 @@
 {
-  "version": "6.06.85",
-  "versionCode": 449,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.85.apk",
-  "sha256": "5ff627a28d747aad782f7b39034a95e18008a776732d0460129d16632a8ab368",
+  "version": "6.06.86",
+  "versionCode": 450,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.86.apk",
+  "sha256": "5aa475b6001bb019f9b86143a879bfbf4fa75c0463195cb0b3cfe46cdc3009a2",
   "notes": [
-    "扩展页、扩展列表、分类标签与详情说明的动画时长改为显式变量计算，兼容更多旧版 WebView",
-    "调整动画速度时立即刷新扩展界面动画时长"
+    "扩展包素材下载支持切到后台继续，下载期间保持运行，结束后自动释放",
+    "修复更新后背景偶发消失：竖屏视频未就绪或加载失败时回退原视频或保留海报，不再隐藏整个背景层",
+    "扩展背景音、点击音效和开机语音的优先级低于音乐播放器和视频播放器，音乐播放时扩展背景自动静音，音乐播放器不再暂停扩展背景",
+    "扩展列表、清单与素材多镜像并发取最快，记住最快镜像顺序",
+    "扩展素材最多 4 个并发下载，更新包自动测速选择最快下载源",
+    "删除已安装扩展前增加确认提示"
   ],
-  "minVersionCode": 445,
+  "minVersionCode": 446,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -18,8 +22,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798899872592,
-  "minVersion": "6.06.81",
+  "updatedAt": 1798902207293,
+  "minVersion": "6.06.82",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
