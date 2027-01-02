@@ -1,14 +1,14 @@
 {
-  "version": "6.06.76",
-  "versionCode": 440,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.76.apk",
-  "sha256": "3fe1d3aa1ca8d39da8e65f6d2f03a8125285c95975462e532950fbae532416c6",
+  "version": "6.06.77",
+  "versionCode": 441,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.77.apk",
+  "sha256": "90f9da24503ea0a3b3ef1dad40c412532b2aa8d74c991fdcf2bec7132943f647",
   "notes": [
-    "拖动时选中胶囊在主页栏范围内自由连续跟随手指，途中不吸附",
-    "拖动途中不再提前高亮或震动，松手落点确定后才切换",
-    "点击某个选项，或拖动松手落到某个选项后，自动吸附并修订选中位置"
+    "修复主页栏拖动中途被系统手势打断，导致只能在选项附近小范围移动的问题",
+    "主页栏触摸不再被页面滑动和下拉刷新抢占，拖动更跟手",
+    "拖动中被打断时按最后位置落定，不再弹回原选项"
   ],
-  "minVersionCode": 436,
+  "minVersionCode": 437,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -19,8 +19,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798864600303,
-  "minVersion": "6.06.72",
+  "updatedAt": 1798865489038,
+  "minVersion": "6.06.73",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
