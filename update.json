@@ -1,17 +1,13 @@
 {
-  "version": "6.06.84",
-  "versionCode": 448,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.84.apk",
-  "sha256": "21faad38d5ee9d0cad2f2e1af93c2185727406def225a1e0b9d8b43d19600266",
+  "version": "6.06.85",
+  "versionCode": 449,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.85.apk",
+  "sha256": "5ff627a28d747aad782f7b39034a95e18008a776732d0460129d16632a8ab368",
   "notes": [
-    "扩展包安装或更新必须等全部素材下载并校验可渲染后才算成功，并显示素材下载进度",
-    "修复扩展详情弹层被扩展包页面遮挡的问题",
-    "所有界面隐藏 GitHub 网址",
-    "禁用扩展后立即关闭其背景、音效、图标、开机动画等全部内容",
-    "设置页的扩展包大项直接进入扩展详情，扩展列表整项可点开详情",
-    "扩展页、扩展列表、分类标签与详情说明增加入场和按压动画，适配动画速度、无动画、低性能、省电与减少动画"
+    "扩展页、扩展列表、分类标签与详情说明的动画时长改为显式变量计算，兼容更多旧版 WebView",
+    "调整动画速度时立即刷新扩展界面动画时长"
   ],
-  "minVersionCode": 444,
+  "minVersionCode": 445,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -22,8 +18,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798899735842,
-  "minVersion": "6.06.80",
+  "updatedAt": 1798899872592,
+  "minVersion": "6.06.81",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
