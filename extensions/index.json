@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:15:00+08:00",
+  "updatedAt": "2027-01-02T17:45:00+08:00",
   "extensions": [
     {
       "id": "sakura-night",
@@ -73,6 +73,15 @@
       "author": "Nova 效果工坊",
       "description": "斜落的流星与细微星尘，沿用当前主题强调色",
       "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/meteor-dream/manifest.json"
+    },
+    {
+      "id": "huiliyi-sunset",
+      "name": "上杉绘梨衣 · 落日余晖",
+      "version": "1.0.0",
+      "type": "theme",
+      "author": "Nova 主题社区 · 素材由用户提供",
+      "description": "绘梨衣主题：暖色夕阳配色、全界面统一循环视频背景（含声音与1080p画质）、绘梨衣全屏开机动画与专属配图",
+      "manifest": "https://raw.githubusercontent.com/moombike/nova-control/main/extensions/huiliyi-sunset/manifest.json"
     }
   ]
 }
