@@ -1,15 +1,16 @@
 {
-  "version": "6.06.78",
-  "versionCode": 442,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.78.apk",
-  "sha256": "097e028726fd63a05299fd7494de34f0733b3fcb7ba2c6043e9afdfb8c90ac8d",
+  "version": "6.06.79",
+  "versionCode": 443,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.79.apk",
+  "sha256": "acf0e3d8bdca67f1db3d2d67ddb32d4caed28cfb2e387331e780fddd2160e112",
   "notes": [
-    "首屏卡片文字适配拆成空闲分批处理，减少刚打开时的掉帧和卡顿",
-    "启动时非关键后台任务、设备采集与登录同步延后执行，先保证页面可操作",
-    "启动遮罩显示期间暂停装饰与骨架动画，遮罩消失后自动恢复",
-    "静态资源加入 ETag 协商缓存，再次打开不必重复传输整份脚本和样式"
+    "视频、帖子、短视频、漫画和分类刷新改为渐进式首屏，先到的网源先显示",
+    "详情加载合并重复请求，并防止切换内容后旧响应覆盖当前页面",
+    "评论区支持滚动到底自动加载更多，加载更多按评论去重并防止过期响应覆盖",
+    "评论刷新保留已有内容直到新数据到达，漫画热门刷新保留旧数据并合并重复请求",
+    "短视频继续加载时复用滚动观察器，不再反复重建"
   ],
-  "minVersionCode": 438,
+  "minVersionCode": 439,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -20,8 +21,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798868337790,
-  "minVersion": "6.06.74",
+  "updatedAt": 1798870234419,
+  "minVersion": "6.06.75",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
