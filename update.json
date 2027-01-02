@@ -1,16 +1,14 @@
 {
-  "version": "6.06.79",
-  "versionCode": 443,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.79.apk",
-  "sha256": "acf0e3d8bdca67f1db3d2d67ddb32d4caed28cfb2e387331e780fddd2160e112",
+  "version": "6.06.80",
+  "versionCode": 444,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.80.apk",
+  "sha256": "785c10f3812a0aa363668c9d885e82300fe9414149fdd3f388ca8962e21f1dae",
   "notes": [
-    "视频、帖子、短视频、漫画和分类刷新改为渐进式首屏，先到的网源先显示",
-    "详情加载合并重复请求，并防止切换内容后旧响应覆盖当前页面",
-    "评论区支持滚动到底自动加载更多，加载更多按评论去重并防止过期响应覆盖",
-    "评论刷新保留已有内容直到新数据到达，漫画热门刷新保留旧数据并合并重复请求",
-    "短视频继续加载时复用滚动观察器，不再反复重建"
+    "修复主页栏刚开始拖动时先卡顿一下的问题",
+    "拖动期间不再反复重绘背景模糊和发光高光，改为拖动前固定效果",
+    "去掉拖动时无效的整页样式重算，滑动更跟手"
   ],
-  "minVersionCode": 439,
+  "minVersionCode": 440,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -21,8 +19,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798870234419,
-  "minVersion": "6.06.75",
+  "updatedAt": 1798872072797,
+  "minVersion": "6.06.76",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
