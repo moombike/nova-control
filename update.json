@@ -1,17 +1,14 @@
 {
-  "version": "6.06.86",
-  "versionCode": 450,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.86.apk",
-  "sha256": "5aa475b6001bb019f9b86143a879bfbf4fa75c0463195cb0b3cfe46cdc3009a2",
+  "version": "6.06.87",
+  "versionCode": 451,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.87.apk",
+  "sha256": "b25364be901a87c185255598d4211f3032e141ff79a84ebb827798f064128af6",
   "notes": [
-    "扩展包素材下载支持切到后台继续，下载期间保持运行，结束后自动释放",
-    "修复更新后背景偶发消失：竖屏视频未就绪或加载失败时回退原视频或保留海报，不再隐藏整个背景层",
-    "扩展背景音、点击音效和开机语音的优先级低于音乐播放器和视频播放器，音乐播放时扩展背景自动静音，音乐播放器不再暂停扩展背景",
-    "扩展列表、清单与素材多镜像并发取最快，记住最快镜像顺序",
-    "扩展素材最多 4 个并发下载，更新包自动测速选择最快下载源",
-    "删除已安装扩展前增加确认提示"
+    "绘梨衣扩展新增两个可选开机语音：sakura最好了 / 我们都是小怪兽，可在扩展设置或扩展详情中选择、切换或关闭",
+    "开机语音完整播放一遍，播放时替代开机动画音效并让背景音乐暂停/静音",
+    "扩展详情新增「更新内容」，显示各扩展版本的更新记录"
   ],
-  "minVersionCode": 446,
+  "minVersionCode": 447,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -22,8 +19,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798902207293,
-  "minVersion": "6.06.82",
+  "updatedAt": 1798904503301,
+  "minVersion": "6.06.83",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
