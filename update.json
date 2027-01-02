@@ -1,15 +1,15 @@
 {
-  "version": "6.06.74",
-  "versionCode": 438,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.74.apk",
-  "sha256": "e20cb1e605f59d55afd4ced3d9cebb05ad6374d6ded75cd0d18fd1e9016092ed",
+  "version": "6.06.75",
+  "versionCode": 439,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/moombike/nova-control/main/Nova-6.06.75.apk",
+  "sha256": "840e22b6b5708761f83fef026c3b2bc5ef6f2053f3e64d842621175627d946fb",
   "notes": [
-    "参考现代底部栏动画：选中项图标弹性放大、标签轻微上浮",
-    "点击加入水波扩散反馈",
-    "拖动时选中胶囊弹性跟随，松手自然落位",
-    "动画适配动态玻璃，以及无动画、低性能、省电和减少动画设置"
+    "扩大主页栏拖动范围，整栏任意位置按住即可开始拖动",
+    "手指移出栏外也能继续拖动",
+    "拖动改为按帧更新，减少卡顿",
+    "切换页面后自动校正选中胶囊位置，防止错位"
   ],
-  "minVersionCode": 434,
+  "minVersionCode": 435,
   "force": false,
   "autoUpdate": true,
   "kill": false,
@@ -20,8 +20,8 @@
     "android": []
   },
   "allow": [],
-  "updatedAt": 1798834235420,
-  "minVersion": "6.06.70",
+  "updatedAt": 1798863857643,
+  "minVersion": "6.06.71",
   "notices": [
     {
       "id": "srv-mycoos0e-z6gwp",
