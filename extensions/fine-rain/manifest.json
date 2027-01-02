@@ -39,5 +39,10 @@
       "var": "--ext-rain-speed"
     }
   ],
-  "css": "@keyframes extRainFall{0%{transform:translate3d(0,-12%,0)}100%{transform:translate3d(-9%,12%,0)}}\nbody.ext-rain-on #app::before{content:\"\";position:fixed;inset:-20% -10%;z-index:-1;pointer-events:none;opacity:calc(var(--ext-rain-opacity,38)/100);background-image:repeating-linear-gradient(103deg,transparent 0 32px,rgba(220,240,255,.30) 32px 33px,transparent 33px 64px),repeating-linear-gradient(101deg,transparent 0 53px,rgba(255,255,255,.18) 53px 54px,transparent 54px 108px);background-size:220px 420px,330px 620px;animation:extRainFall calc(var(--ext-rain-speed,2)*1.6s) linear infinite;will-change:transform;mix-blend-mode:screen}\nbody.no-anim.ext-rain-on #app::before,body.perf-lite.ext-rain-on #app::before,body.perf-low.ext-rain-on #app::before,body.fx-lite.ext-rain-on #app::before{animation:none!important;opacity:.12}\nbody.battery.ext-rain-on #app::before{display:none!important}\n@media (prefers-reduced-motion:reduce){body.ext-rain-on #app::before{animation:none!important;opacity:.12}}"
+  "css": "@keyframes extRainFall{0%{transform:translate3d(0,-12%,0)}100%{transform:translate3d(-9%,12%,0)}}\nbody.ext-rain-on #app::before{content:\"\";position:fixed;inset:-20% -10%;z-index:-1;pointer-events:none;opacity:calc(var(--ext-rain-opacity,38)/100);background-image:repeating-linear-gradient(103deg,transparent 0 32px,rgba(220,240,255,.30) 32px 33px,transparent 33px 64px),repeating-linear-gradient(101deg,transparent 0 53px,rgba(255,255,255,.18) 53px 54px,transparent 54px 108px);background-size:220px 420px,330px 620px;animation:extRainFall calc(var(--ext-rain-speed,2)*1.6s) linear infinite;will-change:transform;mix-blend-mode:screen}\nbody.no-anim.ext-rain-on #app::before,body.perf-lite.ext-rain-on #app::before,body.perf-low.ext-rain-on #app::before,body.fx-lite.ext-rain-on #app::before{animation:none!important;opacity:.12}\nbody.battery.ext-rain-on #app::before{display:none!important}\n@media (prefers-reduced-motion:reduce){body.ext-rain-on #app::before{animation:none!important;opacity:.12}}",
+  "details": [
+    "窗外斜斜落下的细雨装饰，安静不抢戏，不改主题配色。",
+    "可在扩展设置中开关显示，并调整雨丝亮度（10–70）与落雨速度（1–4）。",
+    "关闭显示后扩展仍保留，只是隐藏雨丝效果。"
+  ]
 }
